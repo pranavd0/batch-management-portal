@@ -1,0 +1,61 @@
+<!--
+  File Name: index.html
+  Description: Main user interface for batch-management-portal providing CRUD controls for batch records.
+  Author: Pranav Dhawale (pranavd0)
+  Dependencies: style.css, script.js
+-->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>batch-management-portal</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <main class="portal-container">
+        <header class="portal-header">
+            <h1>batch-management-portal</h1>
+            <p class="subtitle">Full-Stack Batch Management System (Spring Boot &amp; MongoDB)</p>
+        </header>
+
+        <section class="form-card" aria-label="Batch Form">
+            <div class="form-group">
+                <label for="batchId">Batch ID</label>
+                <input type="text" id="batchId" placeholder="24-character MongoDB ObjectId (required for Search, Update, Delete)">
+            </div>
+
+            <div class="form-row">
+                <div class="form-group">
+                    <label for="batchName">Batch Name</label>
+                    <input type="text" id="batchName" placeholder="e.g., Java Full Stack">
+                </div>
+
+                <div class="form-group">
+                    <label for="batchFees">Batch Fees</label>
+                    <input type="number" id="batchFees" min="0" placeholder="e.g., 25000">
+                </div>
+            </div>
+
+            <div class="button-group">
+                <button type="button" class="btn btn-primary" onclick="addBatch()">Add Batch</button>
+                <button type="button" class="btn btn-secondary" onclick="getBatches()">Display Batches</button>
+                <button type="button" class="btn btn-info" onclick="getBatch()">Search Batch</button>
+                <button type="button" class="btn btn-warning" onclick="updateBatch()">Update Batch</button>
+                <button type="button" class="btn btn-danger" onclick="deleteBatch()">Delete Batch</button>
+                <button type="button" class="btn btn-neutral" onclick="checkHealth()">Health Check</button>
+            </div>
+        </section>
+
+        <section class="response-card" aria-label="Server Response">
+            <div class="response-header">
+                <h2>Server Response</h2>
+                <button type="button" class="btn-clear" onclick="clearForm()">Clear</button>
+            </div>
+            <pre id="output">Ready. Select an action above to interact with the backend API.</pre>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
