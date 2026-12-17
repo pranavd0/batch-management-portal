@@ -95,7 +95,12 @@ batch-management-portal/
 ├── Postman/
 │   └── Portal.postman_collection.json
 ├── Screenshots/
-│   └── README.md
+│   ├── Add-Record.png
+│   ├── Delete-Record.png
+│   ├── Display-Records.png
+│   ├── Home-Page.png
+│   ├── README.md
+│   └── Update-Record.png
 ├── .gitignore
 └── README.md
 ```
@@ -204,13 +209,22 @@ batch-management-portal/
 
 ## 10. Screenshots
 
-Actual runtime screenshots of the application UI should be saved in [Screenshots/](Screenshots/README.md):
+Actual runtime screenshots of the running `batch-management-portal` application (see [Screenshots/](Screenshots/README.md)):
 
-- Home Page (`Home-Page.png`)
-- Add Record (`Add-Record.png`)
-- Display Records (`Display-Records.png`)
-- Update Record (`Update-Record.png`)
-- Delete Record (`Delete-Record.png`)
+### Home Page
+![Home Page](Screenshots/Home-Page.png)
+
+### Add Record (`POST /batches`)
+![Add Record](Screenshots/Add-Record.png)
+
+### Display Records (`GET /batches`)
+![Display Records](Screenshots/Display-Records.png)
+
+### Update Record (`PUT /batches/id/{id}`)
+![Update Record](Screenshots/Update-Record.png)
+
+### Delete Record (`DELETE /batches/id/{id}`)
+![Delete Record](Screenshots/Delete-Record.png)
 
 ---
 
@@ -277,7 +291,7 @@ Actual runtime screenshots of the application UI should be saved in [Screenshots
 
 - **Name:** Pranav Dhawale
 - **GitHub:** [https://github.com/pranavd0](https://github.com/pranavd0)
-- **LinkedIn:** `<Add your LinkedIn profile URL>`
+- **LinkedIn:** [https://www.linkedin.com/in/pranav-dhawale-74309132a/](https://www.linkedin.com/in/pranav-dhawale-74309132a/)
 - **Email:** [pranavdhawale2609@gmail.com](mailto:pranavdhawale2609@gmail.com)
 
 ---
