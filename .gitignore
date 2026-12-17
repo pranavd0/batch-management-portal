@@ -1,0 +1,27 @@
+# Compiled Java & Maven artifacts
+Backend/target/
+**/target/
+Backend/HELP.md
+Backend/.mvn/wrapper/maven-wrapper.jar
+!**/src/main/**/target/
+!**/src/test/**/target/
+
+# IDEs & Editors
+.idea/
+*.iws
+*.iml
+*.ipr
+.vscode/
+.settings/
+.project
+.classpath
+.factorypath
+.apt_generated
+.springBeans
+.sts4-cache
+
+# Logs & Environment
+*.log
+.env
+.DS_Store
+Thumbs.db
